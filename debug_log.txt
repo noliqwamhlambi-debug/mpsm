@@ -1,0 +1,393 @@
+[2024-11-14 09:05:42] Received request to fetch product details for ItemID: 2
+[2024-11-14 09:05:42] Product details retrieved successfully for ItemID: 2
+[2024-11-14 09:05:45] Received request to fetch product details for ItemID: 2
+[2024-11-14 09:05:45] Product details retrieved successfully for ItemID: 2
+[2024-11-14 09:07:02] Received request to fetch product details for ItemID: 3
+[2024-11-14 09:07:02] Product details retrieved successfully for ItemID: 3
+[2024-11-14 09:07:20] Received request to fetch product details for ItemID: 5
+[2024-11-14 09:07:20] Product details retrieved successfully for ItemID: 5
+[2024-11-14 09:07:22] Received request to fetch product details for ItemID: 5
+[2024-11-14 09:07:22] Product details retrieved successfully for ItemID: 5
+[2024-11-14 09:07:23] Received request to fetch product details for ItemID: 5
+[2024-11-14 09:07:23] Product details retrieved successfully for ItemID: 5
+[2024-11-14 09:08:50] Received request to fetch product details for ItemID: 1
+[2024-11-14 09:08:50] Product details retrieved successfully for ItemID: 1
+[2024-11-14 09:09:36] Received request to fetch product details for ItemID: 1
+[2024-11-14 09:09:36] Product details retrieved successfully for ItemID: 1
+[2024-11-14 09:10:13] Received request to fetch product details for ItemID: 1
+[2024-11-14 09:10:13] Product details retrieved successfully for ItemID: 1
+[2024-11-14 09:10:16] Received request to fetch product details for ItemID: 1
+[2024-11-14 09:10:16] Product details retrieved successfully for ItemID: 1
+[2024-11-14 09:10:22] Received request to fetch product details for ItemID: 1
+[2024-11-14 09:10:22] Product details retrieved successfully for ItemID: 1
+[2024-11-14 09:12:12] Received request to fetch product details for ItemID: 1
+[2024-11-14 09:12:12] Product details retrieved successfully for ItemID: 1
+[2024-11-14 09:12:19] Received request to fetch product details for ItemID: 1
+[2024-11-14 09:12:19] Product details retrieved successfully for ItemID: 1
+[2024-11-14 09:12:20] Received request to fetch product details for ItemID: 1
+[2024-11-14 09:12:20] Product details retrieved successfully for ItemID: 1
+[2024-11-14 09:12:31] Received request to fetch product details for ItemID: 1
+[2024-11-14 09:12:31] Product details retrieved successfully for ItemID: 1
+[2024-11-14 09:13:52] Received request to fetch product details for ItemID: 1
+[2024-11-14 09:13:52] Product details retrieved successfully for ItemID: 1
+[2024-11-14 09:14:16] Received request to fetch product details for ItemID: 1
+[2024-11-14 09:14:16] Product details retrieved successfully for ItemID: 1
+[2024-11-14 09:18:14] Received request to fetch product details for ItemID: 1
+[2024-11-14 09:18:14] Product details retrieved successfully for ItemID: 1
+[2024-11-14 09:18:32] Received request to fetch product details for ItemID: 1
+[2024-11-14 09:18:32] Product details retrieved successfully for ItemID: 1
+[2024-11-14 09:18:51] Received request to fetch product details for ItemID: 1
+[2024-11-14 09:18:51] Product details retrieved successfully for ItemID: 1
+[2024-11-14 09:54:11] Unread notifications count: 3
+[2024-11-14 09:56:05] Unread notifications count: 3
+[2024-11-14 09:57:22] Unread notifications count: 3
+[2024-11-14 09:57:46] Unread notifications count: 3
+[2024-11-14 09:57:59] Unread notifications count: 3
+[2024-11-14 09:58:25] Unread notifications count: 3
+[2024-11-14 09:58:39] Unread notifications count: 3
+[2024-11-14 10:07:28] Unread notifications count: 3
+[2024-11-14 10:07:48] Unread notifications count: 3
+[2024-11-14 10:08:17] Unread notifications count: 3
+[2024-11-14 10:12:16] Unread notifications count: 3
+[2024-11-14 10:15:08] Unread notifications count: 3
+[2024-11-14 10:15:15] Unread notifications count: 3
+[2024-11-14 10:21:46] Unread notifications count: 3
+[2024-11-14 10:22:25] Unread notifications count: 3
+[2024-11-14 10:25:05] Unread notifications count: 3
+[2024-11-14 10:33:15] Unread notifications count: 3
+[2024-11-14 11:15:05] Unread notifications count: 3
+[2024-11-14 11:15:39] Unread notifications count: 3
+[2024-11-14 11:16:05] Unread notifications count: 3
+[2024-11-14 11:19:29] Unread notifications count: 3
+[2024-11-14 11:24:25] Unread notifications count: 3
+[2024-11-14 11:33:25] Unread notifications count: 3
+[2024-11-14 11:33:30] Unread notifications count: 3
+[2024-11-14 11:35:39] Unread notifications count: 3
+[2024-11-14 11:37:39] Unread notifications count: 3
+[2024-11-14 11:42:36] Unread notifications count: 3
+[2024-11-14 11:42:49] Unread notifications count: 3
+[2024-11-14 11:42:55] Unread notifications count: 3
+[2024-11-14 11:43:36] Unread notifications count: 3
+[2024-11-14 12:32:37] Unread notifications count: 7
+[2024-11-14 12:32:52] Unread notifications count: 7
+[2024-11-14 12:33:05] Unread notifications count: 7
+[2024-11-14 12:33:18] Unread notifications count: 7
+[2024-11-14 12:33:30] Unread notifications count: 7
+[2024-11-14 12:34:09] Unread notifications count: 7
+[2024-11-14 12:34:09] Unread notifications count: 7
+[2024-11-14 12:34:13] Unread notifications count: 7
+[2024-11-14 12:34:22] Unread notifications count: 7
+[2024-11-14 12:34:27] Unread notifications count: 7
+[2024-11-14 12:35:40] Unread notifications count: 7
+[2024-11-14 12:35:45] Unread notifications count: 7
+[2024-11-14 12:35:51] Unread notifications count: 7
+[2024-11-14 12:35:53] Unread notifications count: 7
+[2024-11-14 12:35:55] Unread notifications count: 7
+[2024-11-14 12:38:54] Unread notifications count: 7
+[2024-11-14 12:46:40] Unread notifications count: 7
+[2024-11-14 13:01:56] Unread notifications count: 7
+[2024-11-14 13:01:56] Executing query to fetch notifications: SELECT * FROM notifications ORDER BY created_at DESC
+[2024-11-14 13:01:56] Notifications found in database: 7 rows.
+[2024-11-14 13:01:56] Notifications successfully fetched and stored in session.
+[2024-11-14 13:02:01] Unread notifications count: 7
+[2024-11-14 13:02:09] Unread notifications count: 7
+[2024-11-14 13:03:03] Unread notifications count: 7
+[2024-11-14 13:04:04] Unread notifications count: 7
+[2024-11-14 13:04:15] Unread notifications count: 7
+[2024-11-14 13:06:32] Unread notifications count: 7
+[2024-11-14 13:11:43] Unread notifications count: 7
+[2024-11-14 13:11:45] Unread notifications count: 7
+[2024-11-14 13:20:00] Unread notifications count: 7
+[2024-11-14 13:20:02] Unread notifications count: 7
+[2024-11-14 13:20:04] Unread notifications count: 7
+[2024-11-14 13:20:27] Unread notifications count: 7
+[2024-11-14 13:26:41] Unread notifications count: 7
+[2024-11-14 13:26:43] Unread notifications count: 7
+[2024-11-14 13:31:00] Unread notifications count: 10
+[2024-11-14 13:32:51] Unread notifications count: 10
+[2024-11-14 13:35:20] Unread notifications count: 10
+[2024-11-14 13:37:49] Unread notifications count: 10
+[2024-11-14 13:38:37] Unread notifications count: 10
+[2024-11-14 14:10:39] Unread notifications count: 10
+[2024-11-14 14:10:42] Unread notifications count: 10
+[2024-11-14 14:12:26] Unread notifications count: 10
+[2024-11-14 14:13:23] Unread notifications count: 10
+[2024-11-14 14:17:24] Unread notifications count: 10
+[2024-11-14 14:17:37] Unread notifications count: 10
+[2024-11-14 14:18:17] Unread notifications count: 10
+[2024-11-14 14:18:26] Unread notifications count: 10
+[2024-11-14 14:19:10] Unread notifications count: 10
+[2024-11-14 14:19:15] Valid Order ID received: 59
+[2024-11-14 14:19:15] Failed to prepare order query for Order ID 59.
+[2024-11-14 14:19:15] Error for Order ID 59: Order not found or query failed
+[2024-11-14 14:19:22] Valid Order ID received: 59
+[2024-11-14 14:19:22] Failed to prepare order query for Order ID 59.
+[2024-11-14 14:19:22] Error for Order ID 59: Order not found or query failed
+[2024-11-14 14:19:58] Unread notifications count: 10
+[2024-11-14 14:19:58] Executing query to fetch notifications: SELECT * FROM notifications ORDER BY created_at DESC
+[2024-11-14 14:19:58] Notifications found in database: 10 rows.
+[2024-11-14 14:19:58] Notifications successfully fetched and stored in session.
+[2024-11-14 14:20:03] Unread notifications count: 10
+[2024-11-14 14:20:05] Unread notifications count: 10
+[2024-11-14 14:20:13] Unread notifications count: 10
+[2024-11-14 14:20:19] Valid Order ID received: 59
+[2024-11-14 14:20:19] Failed to prepare order query for Order ID 59.
+[2024-11-14 14:20:19] Error for Order ID 59: Order not found or query failed
+[2024-11-14 14:26:27] Unread notifications count: 10
+[2024-11-14 14:26:32] Valid Order ID received: 59
+[2024-11-14 14:26:32] Failed to prepare order query for Order ID 59.
+[2024-11-14 14:26:32] Error for Order ID 59: Order not found or query failed
+[2024-11-14 14:28:06] Unread notifications count: 10
+[2024-11-14 14:28:10] Unread notifications count: 10
+[2024-11-14 15:33:17] Unread notifications count: 10
+[2024-11-14 15:34:22] Unread notifications count: 10
+[2024-11-14 15:34:29] Unread notifications count: 10
+[2024-11-14 15:36:08] Unread notifications count: 10
+[2024-11-14 15:37:10] Unread notifications count: 10
+Delete request received for Item IDs: 2
+Successfully deleted Item IDs: 2
+[2024-11-14 15:37:13] Unread notifications count: 10
+[2024-11-14 15:38:01] Received request to fetch product details for ItemID: 1
+[2024-11-14 15:38:01] Product details retrieved successfully for ItemID: 1
+[2024-11-14 15:39:16] Unread notifications count: 10
+[2024-11-14 15:39:26] Received request to fetch product details for ItemID: 1
+[2024-11-14 15:39:26] Product details retrieved successfully for ItemID: 1
+[2024-11-14 15:41:24] Unread notifications count: 10
+[2024-11-14 15:41:58] Unread notifications count: 10
+[2024-11-14 15:46:59] Unread notifications count: 10
+[2024-11-14 15:54:19] Unread notifications count: 10
+[2024-11-14 15:59:31] Unread notifications count: 10
+[2024-11-14 15:59:33] Unread notifications count: 10
+[2024-11-14 16:00:36] Unread notifications count: 10
+[2024-11-14 16:00:56] Unread notifications count: 10
+[2024-11-14 16:01:22] Unread notifications count: 10
+[2024-11-14 16:01:39] Unread notifications count: 10
+[2024-11-14 16:02:24] Unread notifications count: 10
+[2024-11-14 16:02:27] Unread notifications count: 10
+[2024-11-14 16:02:44] Unread notifications count: 10
+[2024-11-14 16:02:55] Unread notifications count: 10
+[2024-11-14 16:03:32] Unread notifications count: 10
+[2024-11-14 16:03:56] Unread notifications count: 10
+[2024-11-14 16:03:56] Executing query to fetch notifications: SELECT * FROM notifications ORDER BY created_at DESC
+[2024-11-14 16:03:56] Notifications found in database: 10 rows.
+[2024-11-14 16:03:56] Notifications successfully fetched and stored in session.
+[2024-11-14 16:04:25] Unread notifications count: 10
+[2024-11-14 16:04:25] Executing query to fetch notifications: SELECT * FROM notifications ORDER BY created_at DESC
+[2024-11-14 16:04:25] Notifications found in database: 10 rows.
+[2024-11-14 16:04:25] Notifications successfully fetched and stored in session.
+[2024-11-14 16:04:25] Mark as read/unread request received.
+[2024-11-14 16:04:25] Marking order_id 49 as read/unread.
+[2024-11-14 16:04:25] New read status: 1 for order_id ID: 49
+[2024-11-14 16:04:25] Executing update query: UPDATE notifications SET is_read = ? WHERE order_id = ?
+[2024-11-14 16:04:25] Notification status updated successfully for order_id ID 49.
+[2024-11-14 16:04:25] Redirecting to notifications page after marking read/unread.
+[2024-11-14 16:04:25] Unread notifications count: 9
+[2024-11-14 16:04:25] Executing query to fetch notifications: SELECT * FROM notifications ORDER BY created_at DESC
+[2024-11-14 16:04:25] Notifications found in database: 10 rows.
+[2024-11-14 16:04:25] Notifications successfully fetched and stored in session.
+[2024-11-14 16:04:31] Unread notifications count: 9
+[2024-11-14 16:04:31] Executing query to fetch notifications: SELECT * FROM notifications ORDER BY created_at DESC
+[2024-11-14 16:04:31] Notifications found in database: 10 rows.
+[2024-11-14 16:04:31] Notifications successfully fetched and stored in session.
+[2024-11-14 16:04:31] Delete notifications request received.
+[2024-11-14 16:04:31] Selected notification IDs for deletion: Array
+(
+    [0] => ItemID_64
+)
+
+[2024-11-14 16:04:31] Parsed Item IDs: 64
+[2024-11-14 16:04:31] Parsed Order IDs: 
+[2024-11-14 16:04:31] Delete Query for ItemIDs: DELETE FROM notifications WHERE ItemID IN (?)
+[2024-11-14 16:04:31] 1 Item notifications deleted successfully.
+[2024-11-14 16:04:31] Notifications deleted successfully. Redirecting to notifications page.
+[2024-11-14 16:04:33] Unread notifications count: 9
+[2024-11-14 16:04:33] Executing query to fetch notifications: SELECT * FROM notifications ORDER BY created_at DESC
+[2024-11-14 16:04:33] Notifications found in database: 10 rows.
+[2024-11-14 16:04:33] Notifications successfully fetched and stored in session.
+[2024-11-14 16:04:33] Delete notifications request received.
+[2024-11-14 16:04:33] Selected notification IDs for deletion: Array
+(
+    [0] => ItemID_64
+)
+
+[2024-11-14 16:04:33] Parsed Item IDs: 64
+[2024-11-14 16:04:33] Parsed Order IDs: 
+[2024-11-14 16:04:33] Delete Query for ItemIDs: DELETE FROM notifications WHERE ItemID IN (?)
+[2024-11-14 16:04:33] 1 Item notifications deleted successfully.
+[2024-11-14 16:04:33] Notifications deleted successfully. Redirecting to notifications page.
+[2024-11-14 16:04:33] Unread notifications count: 9
+[2024-11-14 16:04:33] Executing query to fetch notifications: SELECT * FROM notifications ORDER BY created_at DESC
+[2024-11-14 16:04:33] Notifications found in database: 10 rows.
+[2024-11-14 16:04:33] Notifications successfully fetched and stored in session.
+[2024-11-14 16:04:33] Delete notifications request received.
+[2024-11-14 16:04:33] Selected notification IDs for deletion: Array
+(
+    [0] => ItemID_64
+)
+
+[2024-11-14 16:04:33] Parsed Item IDs: 64
+[2024-11-14 16:04:33] Parsed Order IDs: 
+[2024-11-14 16:04:33] Delete Query for ItemIDs: DELETE FROM notifications WHERE ItemID IN (?)
+[2024-11-14 16:04:33] 1 Item notifications deleted successfully.
+[2024-11-14 16:04:33] Notifications deleted successfully. Redirecting to notifications page.
+[2024-11-14 16:04:34] Unread notifications count: 9
+[2024-11-14 16:04:34] Executing query to fetch notifications: SELECT * FROM notifications ORDER BY created_at DESC
+[2024-11-14 16:04:34] Notifications found in database: 10 rows.
+[2024-11-14 16:04:34] Notifications successfully fetched and stored in session.
+[2024-11-14 16:04:34] Delete notifications request received.
+[2024-11-14 16:04:34] Selected notification IDs for deletion: Array
+(
+    [0] => ItemID_64
+)
+
+[2024-11-14 16:04:34] Parsed Item IDs: 64
+[2024-11-14 16:04:34] Parsed Order IDs: 
+[2024-11-14 16:04:34] Delete Query for ItemIDs: DELETE FROM notifications WHERE ItemID IN (?)
+[2024-11-14 16:04:34] 1 Item notifications deleted successfully.
+[2024-11-14 16:04:34] Notifications deleted successfully. Redirecting to notifications page.
+[2024-11-14 16:04:34] Unread notifications count: 9
+[2024-11-14 16:04:34] Executing query to fetch notifications: SELECT * FROM notifications ORDER BY created_at DESC
+[2024-11-14 16:04:34] Notifications found in database: 10 rows.
+[2024-11-14 16:04:34] Notifications successfully fetched and stored in session.
+[2024-11-14 16:04:34] Delete notifications request received.
+[2024-11-14 16:04:34] Selected notification IDs for deletion: Array
+(
+    [0] => ItemID_64
+)
+
+[2024-11-14 16:04:34] Parsed Item IDs: 64
+[2024-11-14 16:04:34] Parsed Order IDs: 
+[2024-11-14 16:04:34] Delete Query for ItemIDs: DELETE FROM notifications WHERE ItemID IN (?)
+[2024-11-14 16:04:34] 1 Item notifications deleted successfully.
+[2024-11-14 16:04:34] Notifications deleted successfully. Redirecting to notifications page.
+[2024-11-14 16:04:34] Unread notifications count: 9
+[2024-11-14 16:04:34] Executing query to fetch notifications: SELECT * FROM notifications ORDER BY created_at DESC
+[2024-11-14 16:04:34] Notifications found in database: 10 rows.
+[2024-11-14 16:04:34] Notifications successfully fetched and stored in session.
+[2024-11-14 16:04:34] Delete notifications request received.
+[2024-11-14 16:04:34] Selected notification IDs for deletion: Array
+(
+    [0] => ItemID_64
+)
+
+[2024-11-14 16:04:34] Parsed Item IDs: 64
+[2024-11-14 16:04:34] Parsed Order IDs: 
+[2024-11-14 16:04:34] Delete Query for ItemIDs: DELETE FROM notifications WHERE ItemID IN (?)
+[2024-11-14 16:04:34] 1 Item notifications deleted successfully.
+[2024-11-14 16:04:34] Notifications deleted successfully. Redirecting to notifications page.
+[2024-11-14 16:04:35] Unread notifications count: 9
+[2024-11-14 16:04:35] Executing query to fetch notifications: SELECT * FROM notifications ORDER BY created_at DESC
+[2024-11-14 16:04:35] Notifications found in database: 10 rows.
+[2024-11-14 16:04:35] Notifications successfully fetched and stored in session.
+[2024-11-14 16:04:35] Delete notifications request received.
+[2024-11-14 16:04:35] Selected notification IDs for deletion: Array
+(
+    [0] => ItemID_64
+)
+
+[2024-11-14 16:04:35] Parsed Item IDs: 64
+[2024-11-14 16:04:35] Parsed Order IDs: 
+[2024-11-14 16:04:35] Delete Query for ItemIDs: DELETE FROM notifications WHERE ItemID IN (?)
+[2024-11-14 16:04:35] 1 Item notifications deleted successfully.
+[2024-11-14 16:04:35] Notifications deleted successfully. Redirecting to notifications page.
+[2024-11-14 16:04:35] Unread notifications count: 9
+[2024-11-14 16:04:35] Executing query to fetch notifications: SELECT * FROM notifications ORDER BY created_at DESC
+[2024-11-14 16:04:35] Notifications found in database: 10 rows.
+[2024-11-14 16:04:35] Notifications successfully fetched and stored in session.
+[2024-11-14 16:04:35] Delete notifications request received.
+[2024-11-14 16:04:35] Selected notification IDs for deletion: Array
+(
+    [0] => ItemID_64
+)
+
+[2024-11-14 16:04:35] Parsed Item IDs: 64
+[2024-11-14 16:04:35] Parsed Order IDs: 
+[2024-11-14 16:04:35] Delete Query for ItemIDs: DELETE FROM notifications WHERE ItemID IN (?)
+[2024-11-14 16:04:35] 1 Item notifications deleted successfully.
+[2024-11-14 16:04:35] Notifications deleted successfully. Redirecting to notifications page.
+[2024-11-14 16:04:35] Unread notifications count: 9
+[2024-11-14 16:04:35] Executing query to fetch notifications: SELECT * FROM notifications ORDER BY created_at DESC
+[2024-11-14 16:04:35] Notifications found in database: 10 rows.
+[2024-11-14 16:04:35] Notifications successfully fetched and stored in session.
+[2024-11-14 16:04:35] Delete notifications request received.
+[2024-11-14 16:04:35] Selected notification IDs for deletion: Array
+(
+    [0] => ItemID_64
+)
+
+[2024-11-14 16:04:35] Parsed Item IDs: 64
+[2024-11-14 16:04:35] Parsed Order IDs: 
+[2024-11-14 16:04:35] Delete Query for ItemIDs: DELETE FROM notifications WHERE ItemID IN (?)
+[2024-11-14 16:04:35] 1 Item notifications deleted successfully.
+[2024-11-14 16:04:35] Notifications deleted successfully. Redirecting to notifications page.
+[2024-11-14 16:04:35] Unread notifications count: 9
+[2024-11-14 16:04:35] Executing query to fetch notifications: SELECT * FROM notifications ORDER BY created_at DESC
+[2024-11-14 16:04:35] Notifications found in database: 10 rows.
+[2024-11-14 16:04:35] Notifications successfully fetched and stored in session.
+[2024-11-14 16:04:35] Delete notifications request received.
+[2024-11-14 16:04:35] Selected notification IDs for deletion: Array
+(
+    [0] => ItemID_64
+)
+
+[2024-11-14 16:04:35] Parsed Item IDs: 64
+[2024-11-14 16:04:35] Parsed Order IDs: 
+[2024-11-14 16:04:35] Delete Query for ItemIDs: DELETE FROM notifications WHERE ItemID IN (?)
+[2024-11-14 16:04:35] 1 Item notifications deleted successfully.
+[2024-11-14 16:04:35] Notifications deleted successfully. Redirecting to notifications page.
+[2024-11-14 16:04:35] Unread notifications count: 9
+[2024-11-14 16:04:35] Executing query to fetch notifications: SELECT * FROM notifications ORDER BY created_at DESC
+[2024-11-14 16:04:35] Notifications found in database: 10 rows.
+[2024-11-14 16:04:35] Notifications successfully fetched and stored in session.
+[2024-11-14 16:04:35] Delete notifications request received.
+[2024-11-14 16:04:35] Selected notification IDs for deletion: Array
+(
+    [0] => ItemID_64
+)
+
+[2024-11-14 16:04:35] Parsed Item IDs: 64
+[2024-11-14 16:04:35] Parsed Order IDs: 
+[2024-11-14 16:04:35] Delete Query for ItemIDs: DELETE FROM notifications WHERE ItemID IN (?)
+[2024-11-14 16:04:35] 1 Item notifications deleted successfully.
+[2024-11-14 16:04:35] Notifications deleted successfully. Redirecting to notifications page.
+[2024-11-14 16:04:36] Unread notifications count: 9
+[2024-11-14 16:04:36] Executing query to fetch notifications: SELECT * FROM notifications ORDER BY created_at DESC
+[2024-11-14 16:04:36] Notifications found in database: 10 rows.
+[2024-11-14 16:04:36] Notifications successfully fetched and stored in session.
+[2024-11-14 16:04:36] Delete notifications request received.
+[2024-11-14 16:04:36] Selected notification IDs for deletion: Array
+(
+    [0] => ItemID_64
+)
+
+[2024-11-14 16:04:36] Parsed Item IDs: 64
+[2024-11-14 16:04:36] Parsed Order IDs: 
+[2024-11-14 16:04:36] Delete Query for ItemIDs: DELETE FROM notifications WHERE ItemID IN (?)
+[2024-11-14 16:04:36] 1 Item notifications deleted successfully.
+[2024-11-14 16:04:36] Notifications deleted successfully. Redirecting to notifications page.
+[2024-11-14 16:04:36] Unread notifications count: 9
+[2024-11-14 16:04:36] Executing query to fetch notifications: SELECT * FROM notifications ORDER BY created_at DESC
+[2024-11-14 16:04:36] Notifications found in database: 10 rows.
+[2024-11-14 16:04:36] Notifications successfully fetched and stored in session.
+[2024-11-14 16:04:36] Delete notifications request received.
+[2024-11-14 16:04:36] Selected notification IDs for deletion: Array
+(
+    [0] => ItemID_64
+)
+
+[2024-11-14 16:04:36] Parsed Item IDs: 64
+[2024-11-14 16:04:36] Parsed Order IDs: 
+[2024-11-14 16:04:36] Delete Query for ItemIDs: DELETE FROM notifications WHERE ItemID IN (?)
+[2024-11-14 16:04:36] 1 Item notifications deleted successfully.
+[2024-11-14 16:04:36] Notifications deleted successfully. Redirecting to notifications page.
+[2024-11-14 16:04:57] Unread notifications count: 9
+[2024-11-14 16:05:03] Unread notifications count: 9
+[2024-11-14 16:05:05] Unread notifications count: 9
+[2024-11-14 16:05:06] Unread notifications count: 9
+[2024-11-14 16:05:07] Unread notifications count: 9
+[2024-11-14 16:05:07] Unread notifications count: 9
+[2024-11-14 16:05:08] Unread notifications count: 9
+[2024-11-14 16:05:08] Unread notifications count: 9
+[2024-11-14 16:05:08] Unread notifications count: 9
+[2024-11-14 16:05:09] Unread notifications count: 9
+[2024-11-14 16:05:09] Unread notifications count: 9
